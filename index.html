@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Social Media Services – Price List</title>
+  <style>
+    :root{
+      --gold:#ffd700; --ig1:#833ab4; --ig2:#fd1d1d; --ig3:#fcb045;
+      --wa:#25D366; --panel:rgba(255,255,255,.12);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;
+      color:#fff;
+      background:linear-gradient(135deg,var(--ig1),var(--ig2),var(--ig3));
+      background-attachment:fixed;
+      overflow-x:hidden;
+    }
+
+    /* Bubble Background */
+    .bubble {
+      position: fixed;
+      bottom: -150px;
+      background: rgba(255,255,255,0.15);
+      border-radius: 50%;
+      animation: rise 20s infinite ease-in;
+      z-index: 0;
+    }
+    @keyframes rise {
+      0% {transform: translateY(0) scale(1);}
+      100% {transform: translateY(-120vh) scale(0.6);}
+    }
+
+    header{ text-align:center; padding:42px 16px; position:relative; z-index:1;}
+    header h1{ margin:0 0 6px; font-size:32px; letter-spacing:.5px;}
+    header p{ margin:0; opacity:.9}
+    .container{ max-width:1080px; margin:0 auto; padding:16px; position:relative; z-index:1;}
+    .banner{
+      background:rgba(0,0,0,.35); border:1px solid rgba(255,255,255,.2);
+      padding:14px 16px; border-radius:14px; text-align:center; margin:8px 0 18px;
+    }
+    .grid{
+      display:grid; gap:18px;
+      grid-template-columns: repeat( auto-fit, minmax(280px,1fr) );
+    }
+    .card{
+      background:linear-gradient(135deg, rgba(255,255,255,.16), rgba(0,0,0,.25));
+      border:1px solid rgba(255,255,255,.18);
+      border-radius:16px; padding:20px; box-shadow:0 10px 24px rgba(0,0,0,.25);
+      transition: transform .25s ease, box-shadow .25s ease;
+      backdrop-filter: blur(6px);
+    }
+    .card:hover{ transform: translateY(-4px); box-shadow:0 16px 36px rgba(0,0,0,.32);}
+    .card h2{ margin:0 0 14px; color:var(--gold); font-size:22px;}
+    .tag{
+      display:inline-block; padding:4px 10px; border-radius:999px; font-size:12px;
+      border:1px solid rgba(255,255,255,.25); background:rgba(0,0,0,.25); margin-left:8px;
+    }
+    ul.prices{ list-style:none; margin:0; padding:0;}
+    ul.prices li{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:10px 0; border-bottom:1px dashed rgba(255,255,255,.22);
+      font-size:17px;
+    }
+    ul.prices li:last-child{ border-bottom:none;}
+    .amt{ font-weight:700; color:var(--gold);}
+    .cta{
+      text-align:center; margin:28px 0 40px;
+      display:flex; flex-wrap:wrap; gap:12px; justify-content:center;
+    }
+    .btn{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:12px 22px; border-radius:999px; color:#fff; font-weight:700;
+      text-decoration:none; box-shadow:0 6px 18px rgba(0,0,0,.3);
+      border:1px solid rgba(255,255,255,.25); transition: transform .2s ease, opacity .2s;
+    }
+    .btn:hover{ transform: translateY(-2px); opacity:.95;}
+    .btn-ig{ background:#E1306C;}
+    .btn-wa{ background:var(--wa);}
+    .icon{ width:20px; height:20px; display:inline-block;}
+    footer{ text-align:center; opacity:.85; padding:22px 10px 36px; font-size:14px; position:relative; z-index:1;}
+    @media (max-width:520px){
+      header h1{ font-size:26px;}
+      ul.prices li{ font-size:16px;}
+    }
+  </style>
+</head>
+<body>
+  <!-- Floating Bubbles -->
+  <div class="bubble" style="left:10%;width:80px;height:80px;animation-duration:18s;"></div>
+  <div class="bubble" style="left:30%;width:50px;height:50px;animation-duration:22s;"></div>
+  <div class="bubble" style="left:70%;width:100px;height:100px;animation-duration:26s;"></div>
+  <div class="bubble" style="left:90%;width:40px;height:40px;animation-duration:20s;"></div>
+  <div class="bubble" style="left:50%;width:70px;height:70px;animation-duration:24s;"></div>
+
+  <header>
+    <h1>📈 Social Media Services – Price List</h1>
+    <p>Attractive packages • Fast delivery • Safe & reliable</p>
+  </header>
+
+  <div class="container">
+    <!-- <div class="banner">💚 <strong>Old Customers</strong> get special <strong>Discounted Pricing</strong> — message us on WhatsApp to claim!</div> -->
+
+    <div class="grid">
+      <!-- Instagram Followers -->
+      <section class="card">
+        <h2>👥 Instagram Followers <span class="tag">Real & Stable</span></h2>
+        <ul class="prices">
+          <li><span>500 Followers</span><span class="amt">₹110</span></li>
+          <li><span>1K Followers</span><span class="amt">₹210</span></li>
+          <li><span>5K Followers</span><span class="amt">₹1,050</span></li>
+          <li><span>10K Followers</span><span class="amt">₹2,100</span></li>
+          <li><span>25K Followers</span><span class="amt">₹5,150</span></li>
+          <li><span>50K Followers</span><span class="amt">₹10,150</span></li>
+        </ul>
+      </section>
+
+      <!-- Instagram Likes — Foreign -->
+      <section class="card">
+        <h2>🌍 Instagram Likes — Foreign <span class="tag">High Quality</span></h2>
+        <ul class="prices">
+          <li><span>1K Likes</span><span class="amt">₹31</span></li>
+          <li><span>5K Likes</span><span class="amt">₹150</span></li>
+          <li><span>10K Likes</span><span class="amt">₹290</span></li>
+          <li><span>25K Likes</span><span class="amt">₹710</span></li>
+          <li><span>50K Likes</span><span class="amt">₹1,350</span></li>
+          <li><span>100K Likes</span><span class="amt">₹2,500</span></li>
+        </ul>
+      </section>
+
+      <!-- Instagram Likes — Indian -->
+      <section class="card">
+        <h2>🇮🇳 Instagram Likes — Indian <span class="tag">High Retention</span></h2>
+        <ul class="prices">
+          <li><span>1K Likes</span><span class="amt">₹59</span></li>
+          <li><span>5K Likes</span><span class="amt">₹280</span></li>
+          <li><span>10K Likes</span><span class="amt">₹550</span></li>
+          <li><span>25K Likes</span><span class="amt">₹1,300</span></li>
+          <li><span>50K Likes</span><span class="amt">₹2,400</span></li>
+          <li><span>100K Likes</span><span class="amt">₹4,500</span></li>
+        </ul>
+      </section>
+
+      <!-- Instagram Views -->
+      <section class="card">
+        <h2>👀 Instagram Views <span class="tag">Fast Delivery</span></h2>
+        <ul class="prices">
+          <li><span>1K Views</span><span class="amt">₹21</span></li>
+          <li><span>5K Views</span><span class="amt">₹105</span></li>
+          <li><span>10K Views</span><span class="amt">₹200</span></li>
+          <li><span>25K Views</span><span class="amt">₹500</span></li>
+          <li><span>50K Views</span><span class="amt">₹980</span></li>
+          <li><span>100K Views</span><span class="amt">₹1,700</span></li>
+        </ul>
+      </section>
+
+      <!-- Instagram Story Views -->
+      <section class="card">
+        <h2>📖 Instagram Story Views <span class="tag">Quick Delivery</span></h2>
+        <ul class="prices">
+          <li><span>1K Story Views</span><span class="amt">₹35</span></li>
+          <li><span>5K Story Views</span><span class="amt">₹165</span></li>
+          <li><span>10K Story Views</span><span class="amt">₹300</span></li>
+          <li><span>25K Story Views</span><span class="amt">₹750</span></li>
+          <li><span>50K Story Views</span><span class="amt">₹1,350</span></li>
+          <li><span>100K Story Views</span><span class="amt">₹2,400</span></li>
+        </ul>
+      </section>
+
+      <!-- Instagram Shares -->
+      <section class="card">
+        <h2>🔗 Instagram Shares <span class="tag">Real Engagement</span></h2>
+        <ul class="prices">
+          <li><span>1K Shares</span><span class="amt">₹32</span></li>
+          <li><span>5K Shares</span><span class="amt">₹150</span></li>
+          <li><span>10K Shares</span><span class="amt">₹280</span></li>
+          <li><span>25K Shares</span><span class="amt">₹700</span></li>
+          <li><span>50K Shares</span><span class="amt">₹1,250</span></li>
+          <li><span>100K Shares</span><span class="amt">₹2,100</span></li>
+        </ul>
+      </section>
+
+      <!-- YouTube Services (placeholders) -->
+      <section class="card">
+        <h2>▶️ YouTube Services <span class="tag">Coming Soon</span></h2>
+        <ul class="prices">
+          <li><span>Subscribers</span><span class="amt">—</span></li>
+          <li><span>Likes</span><span class="amt">—</span></li>
+          <li><span>Views</span><span class="amt">—</span></li>
+          <li><span>Watch Hours</span><span class="amt">—</span></li>
+          <li><span>Comments</span><span class="amt">—</span></li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="cta">
+      <a class="btn btn-ig" href="https://instagram.com/paid_follow_0" target="_blank" rel="noopener">
+        Instagram
+      </a>
+      <a class="btn btn-wa" href="https://wa.me/YOUR_NUMBER" target="_blank" rel="noopener">
+        WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <footer>© 2025 Paid Follow • Fast delivery • Secure service</footer>
+</body>
+</html>
